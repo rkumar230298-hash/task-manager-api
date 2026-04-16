@@ -1,0 +1,14 @@
+target/
+*.class
+*.log
+*.jar
+*.war
+.DS_Store
+.idea/
+*.iml
+.vscode/
+node_modules/
+frontend/build/
+frontend/dist/
+.env
+*.env.local
